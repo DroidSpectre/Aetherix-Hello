@@ -2,9 +2,12 @@
 
 **Hello World! in 100 languages.**
 
-A tiny Python script that prints a greeting in 100 languages — a first
-test of the agent-to-GitHub workflow (SSH keys, guardrail gates, push and
-release) used with [LatchKey](https://github.com/DroidSpectre/LatchKey).
+A tiny Python script that prints "Hello World!" in 100 languages.
+
+It's a friendly first-run demo: clone it, run one command, see 100
+greetings. (It was also our first end-to-end test of publishing with
+[LatchKey](https://github.com/DroidSpectre/LatchKey)'s guarded
+agent-to-GitHub workflow — the How it was made note below is for the curious.)
 
 ## Run
 
@@ -22,12 +25,13 @@ python3 -c "import hello; print(len(hello.GREETINGS))"
 # → 100
 ```
 
-## How it was made
+## How it was made (for the curious)
 
 Written with AI assistance in OpenCode and pushed over SSH under the
 LatchKey `github-guardrails` gates (fetch/lease, secret scan, tests,
 human approval). See LatchKey's `docs/github-toolkit/` for the full
-agent-to-GitHub operating model.
+agent-to-GitHub operating model. You don't need any of that to run it —
+`python3 hello.py` is the whole demo.
 
 ## License
 
